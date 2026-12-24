@@ -4,6 +4,8 @@
 
 ![HTML5](https://img.shields.io/badge/HTML5-1f2937?style=flat-square)
 
+🔗 **Live demo:** [https://gaber111.github.io/Session-02/](https://gaber111.github.io/Session-02/)
+
 ## 📖 1. Project Overview
 
 Session 02 added the tags that make a page useful: images, links to other pages and to the outside world, and a table.
